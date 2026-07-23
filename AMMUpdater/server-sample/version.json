@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0.72",
+  "package": "packages/AMM-1.0.0.72.zip",
+  "sha256": "REPLACE_WITH_LOWERCASE_HEX_SHA256_OF_THE_ZIP",
+  "launch": "AMM.exe",
+  "mandatory": true,
+  "releaseNotes": "Rebuilt AMM client. First release served by the modern updater."
+}
